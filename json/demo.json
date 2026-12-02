@@ -303,6 +303,17 @@
       }
     },
     {
+      "key": "hanju",
+      "name": "🇰🇷韩剧┃影视",
+      "type": 3,
+      "api": "csp_HanJuTV",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 12,
+      "ext": {
+        "url": "https://hxqapi.hiyun.tv"
+      }
+    {
       "key": "xifan",
       "name": "🥣稀饭┃动漫",
       "type": 3,

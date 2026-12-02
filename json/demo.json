@@ -209,6 +209,17 @@
       }
     },
     {
+      "key": "Mhdy",
+      "name": "🎬猎手┃影视",
+      "type": 3,
+      "api": "csp_Mhdy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 20,
+      "ext": ""
+    },
+    {
       "key": "Mahua",
       "name": "🍡麻花┃1080P",
       "type": 3,

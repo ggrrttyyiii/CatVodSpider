@@ -312,7 +312,21 @@
       "timeout": 12,
       "ext": {
         "url": "https://hxqapi.hiyun.tv"
+      },
+       {
+      "key": "JpysWorld",
+      "name": "🌏金牌┃1080P",
+      "type": 3,
+      "api": "csp_Jpys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "site": "https://yvyeigh.com",
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
       }
+    },
     {
       "key": "xifan",
       "name": "🥣稀饭┃动漫",

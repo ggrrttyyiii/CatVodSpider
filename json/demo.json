@@ -555,6 +555,20 @@
       }
     },
     {
+      "key": "YueTing",
+      "name": "🎧悦听┃音乐听书",
+      "type": 3,
+      "api": "csp_YueTing",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "style": {
+        "type": "oval",
+        "ratio": 1
+      },
+      "ext": {}
+    },
+    {
       "key": "tingshijie",
       "name": "🎧听书┃有声",
       "type": 3,
